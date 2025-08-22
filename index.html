@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Adivina el numero</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Adivina el numero</h1>
+  <div class="game-container">
+    <p>Estoy pensando en un numero entre <strong>1 y 100</strong>.</p>
+    <input type="number" id="guess" placeholder="Tu intento">
+    <button id="check">Probar</button>
+    <div class="resultados">
+      <p class="mensaje"></p>
+      <p class="intentos"></p>
+      <p class="anteriores"></p>
+    </div>
+    <button id="reiniciar" style="display:none;">Jugar de nuevo</button>
+  </div>
+
+  <!-- Importamos el JavaScript externo -->
+  <script src="script.js"></script>
+</body>
+</html>

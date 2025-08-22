@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #222;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+h1 {
+  color: yellow;
+}
+.game-container {
+  background: #333;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0px 0px 10px rgba(255, 255, 0, 0.7);
+}
+input {
+  padding: 8px;
+  width: 100px;
+  font-size: 16px;
+  margin-top: 10px;
+}
+button {
+  padding: 8px 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background: yellow;
+  color: #000;
+  font-weight: bold;
+}
+.resultados {
+  margin-top: 15px;
+}
+.intentos {
+  color: lightblue;
+}
